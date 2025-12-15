@@ -1,42 +1,77 @@
-# weather-dasboard
+# Weather Dashboard
 
-This template should help get you started developing with Vue 3 in Vite.
+Bu taslama, saýlanan şäherler üçin hakyky wagtlaýyn howa maglumatlaryny we çaklamalaryny görkezýän döwrebap web goýmadyr. Ol ulanyjylara şäher gözlemäge, häzirki howa ýagdaýyny, 24 sagatlyk çaklamany we öňümizdäki günleriň howa maglumatlaryny görmäge mümkinçilik berýär.
 
-## Recommended IDE Setup
+![Weather Dashboard](public/screenshot.png)
+_(Bellik: Eger skrinşot bar bolsa goşup bilersiňiz)_
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+## 🌟 Aýratynlyklar
 
-## Recommended Browser Setup
+- **Şäher Gözlegi**: Dünýäniň islendik şäheriniň howa maglumatyny aňsatlyk bilen tapyň (Open-Meteo Geocoding API arkaly).
+- **Hakyky Wagtlaýyn Howa**: Häzirki wagtda temperatura, çyglylyk, şemal tizligi we howa basyşy barada maglumat.
+- **Grafiki Maglumatlar**: 24 sagatlyk temperatura üýtgeşmesini görkezýän interaktiw çyzykly grafik (Chart.js ulanyldy).
+- **7 Günlik Çaklama**: Geljekki günleriň iň ýokary we iň pes temperaturalary we howa ýagdaýy.
+- **Döwrebap Dizaýn**: "Glassmorphism" stilinde, goýy gök fon we ak tekst bilen döredilen owadan interfeýs.
+- **Responsive (Uygulanýan)**: Kompýuterlerde we mobil telefonlarda rahat ulanmak üçin niýetlenen dizaýn.
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd) 
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
+## 🛠 Ulanylan Tehnologiýalar
 
-## Type Support for `.vue` Imports in TS
+Bu taslama şu tehnologiýalar arkaly işlenip düzüldi:
 
-TypeScript cannot handle type information for `.vue` imports by default, so we replace the `tsc` CLI with `vue-tsc` for type checking. In editors, we need [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) to make the TypeScript language service aware of `.vue` types.
+- **[Vue 3](https://vuejs.org/)**: Interfeýs (UI) gurmak üçin JavaScript karkasy (Composition API).
+- **[TypeScript](https://www.typescriptlang.org/)**: Kod ýalňyşlyklaryny azaltmak we has durnukly kod ýazmak üçin.
+- **[Vite](https://vitejs.dev/)**: Çalt işläp düzmek we taslamany ýygnamak üçin gural.
+- **[Pinia](https://pinia.vuejs.org/)**: Goýmanyň ýagdaýyny dolandyrmak (State Management) üçin.
+- **[Chart.js](https://www.chartjs.org/)** & **vue-chartjs**: Howa grafikleri döretmek üçin.
+- **[Open-Meteo API](https://open-meteo.com/)**: Mugt we açyk çeşmeli howa maglumatlary API-sy.
 
-## Customize configuration
+## 🚀 Gurnamak we Işletmek
 
-See [Vite Configuration Reference](https://vite.dev/config/).
+Taslamany öz kompýuteriňizde işletmek üçin aşakdaky ädimleri ýerine ýetiriň:
 
-## Project Setup
+### 1. Talap edilýänler
 
-```sh
+Kompýuteriňizde [Node.js](https://nodejs.org/) (wersiýa 16+) gurnalan bolmalydyr.
+
+### 2. Repozitoriýany göçürip alyň
+
+Taslamany öz kompýuteriňize göçüriň:
+
+```bash
+git clone https://github.com/username/weather-dashboard.git
+cd weather-dashboard
+```
+
+### 3. Kitaphanalary gurnaň
+
+Gerekli ähli baglanyşyklary (dependencies) gurnamak üçin bu buýrugy işlediň:
+
+```bash
 npm install
 ```
 
-### Compile and Hot-Reload for Development
+### 4. Taslamany işlediň (Development)
 
-```sh
+Taslamany lokal (ýerli) serwerde işlemek üçin:
+
+```bash
 npm run dev
 ```
 
-### Type-Check, Compile and Minify for Production
+Buýrugy işleden soň, terminalda çykan salga (adatça `http://localhost:5173`) brauzeriňizde giriň.
 
-```sh
-npm run build
+## 📂 Taslama Gurluşy
+
 ```
+src/
+├── assets/          # CSS faýllar we suratlar
+├── components/      # Gaýtadan ulanylýan Vue komponentleri (CitySearch, CurrentWeather we ş.m.)
+├── stores/          # Pinia stores (howa maglumatlaryny dolandyrmak üçin)
+├── views/           # Esasy sahypalar (DashboardView)
+├── App.vue          # Esasy giriş nokady
+└── main.ts          # Goýmany başladyjy faýl
+```
+
+---
+
+Bu taslama **Antigravity** tarapyndan taýýarlanyldy.
